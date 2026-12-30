@@ -45,3 +45,6 @@ Multiple Linear Regression
 
 ## Notebook File
 RCA_act1.ipynb
+
+##project link
+https://activity1ad3269-hycqmm2hy9u37fes34w3xm.streamlit.app/
